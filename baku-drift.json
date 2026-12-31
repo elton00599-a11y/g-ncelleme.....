@@ -1,9 +1,9 @@
 {
  "v": 10,
- "note": "Baku Drift 5.4.19\nSonsuz 360 düzəldildi: fırlananda maşın sürət itirir.",
+ "note": "Baku Drift 5.4.20\n360 tam əllə: arxaya dön və əks sükanla geri qayıt.",
  "url": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift.apk",
- "web": 116,
- "sig": "3eb01b1a202106c4beca285efc984b4d2afd6dff9f674fb5b84e7b85b9c74be8f897c50291a0d9150e8b7cdc65a1bd3824f678e1c5b6553ace4ba8429d29628fc5888405ef1e2eb26deecbafe615b0a642edf734bc157762e4ecef2a9b69fb696b5225bbb3f620ce33a28e0dce33d26e6b9a8a1a10f0a413a3ba8e4f90a9ed5e75541ba3d789cc128a425fca2092d307782f72287e65cc5d2bf0ad983f4ed10a1049f51db114d0a730caeb4f07f63bdc779853cddfc2f15190ade39e345bb8b02e790356b63b76c161f1390d48873d2c5bb0da852718abac69536da76aadb5264671801824966994b972739572db60ede1d430e478b425e8f9b5c3f791d394a1",
+ "web": 117,
+ "sig": "7e9cf5e4018606c5ae71a353f95bdc9af73fe668f6c9989d7c292463105486162a7162ff52a42b16779f14f53ee3349fb119b6485edce4b2260e912e0057e778a1a8d8869fbc7b30bb602c4d4590f3bf0deea4a582893b366bb4b63c13cc1ee7d8b83c61c234052bc4f0789871f9e674ad77a80c89a87179ee1b79debafd42fc4de1c03f4bc184d5361acfefac676444b7e1bb585ad47f0b5c773cb7662481d03b3dbe9e5a89789f4884d51c5a21c99829e92495764a137c35b6f61c478cb9ccfd4440f08828b9eee94aac651d0e2fe70d0739be9c8e95a7e38cba654fae79addbe74beff2bd66d331d8c82593626c3afbc1ad52d9042cfdf36b3c07ccfa5f3a",
  "min": 10,
- "zip": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift-page-116.zip"
+ "zip": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift-page-117.zip"
 }
