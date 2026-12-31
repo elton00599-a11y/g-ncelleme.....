@@ -1,9 +1,9 @@
 {
  "v": 10,
- "note": "Baku Drift 5.4.13\nDrift xalının yerini, ölçüsünü və şəffaflığını dəyişmək olur: Ayarlar, Ekran, Yerləri dəyiş.",
+ "note": "Baku Drift 5.4.14\nHər maşının öz sükanı var. Kokpitdən drift real videolardakı kimidir: sükan əllərdə fırlanır, sürücü çıxışa baxır.",
  "url": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift.apk",
- "web": 110,
- "sig": "aece1dd0c5dbe0a3245505a6d841131fe64fac5c15fcec89f31b25f9b67b93bc8e0b74a56256c9f1fbc4d0d0c89d88bc793e0ded367b61214bd7d236b06f57beea0c60acfbb690cc0f47c4bb1828f94d822d1651da4b6ca6df082728ea60f9d6bd7be2f2e73a6fe76fd38a3ff9614fee3d486b0eec1ab65fe0de8686e00519acece966909a225441c1a5b35bd00b9a98a7616167bc15f8fc4a929e0c7a8394532de4e813cec83156d7609aa5a64d6546fdc46c2cc093caea8bfe7eaad8e48c14219d8af99f053319f87136cab56cb8fcdd498a8694984452574fb4e11fa7d7c8dd8c0f9db3fa47cfaa15bc72a33b7add0305c0f1e8d8e75bb85609426159232b",
+ "web": 111,
+ "sig": "a481fb4dcee052bfa45d9d602a47efb605dfd4c394db44860aa46930bf0a2bc95d5e08c90bc9b1af96bac851d1c189b11c4bdfc52512e01a0168f54b8e32edc5d84c6c28f2ec0183de760169b36816a30df2840a12a4ea839a7004f28b7c043e82802bbf32768b32f9ded2da9b4992d25476a843d1079698741cea555ebcac5f9662f61846f4efcccc0de0cf0cdffeeab7401b7591abd5706ddf55fe5c842c18215c64dc3e906c4513416bcb6ca05d3532a35d2e18f6d98fd0c361a10fa192cd52e576228ad1f0fb22c28aecfc21f0393b9f0d7b35cb31f8b0d906cdb773a67b2223be49882188c0df736e68ee3eb5aa8caa4844a7141aac95e80481648978d3",
  "min": 10,
- "zip": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift-page-110.zip"
+ "zip": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift-page-111.zip"
 }
