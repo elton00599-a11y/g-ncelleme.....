@@ -1,5 +1,9 @@
 {
  "v": 10,
- "note": "Baku Drift 5.4.12\nSpotify: oyun mahnını özü başladır, əvvəlcədən Spotify açmaq lazım deyil.",
- "url": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift.apk"
+ "note": "Baku Drift 5.4.13\nDrift xalının yerini, ölçüsünü və şəffaflığını dəyişmək olur: Ayarlar, Ekran, Yerləri dəyiş.",
+ "url": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift.apk",
+ "web": 110,
+ "sig": "aece1dd0c5dbe0a3245505a6d841131fe64fac5c15fcec89f31b25f9b67b93bc8e0b74a56256c9f1fbc4d0d0c89d88bc793e0ded367b61214bd7d236b06f57beea0c60acfbb690cc0f47c4bb1828f94d822d1651da4b6ca6df082728ea60f9d6bd7be2f2e73a6fe76fd38a3ff9614fee3d486b0eec1ab65fe0de8686e00519acece966909a225441c1a5b35bd00b9a98a7616167bc15f8fc4a929e0c7a8394532de4e813cec83156d7609aa5a64d6546fdc46c2cc093caea8bfe7eaad8e48c14219d8af99f053319f87136cab56cb8fcdd498a8694984452574fb4e11fa7d7c8dd8c0f9db3fa47cfaa15bc72a33b7add0305c0f1e8d8e75bb85609426159232b",
+ "min": 10,
+ "zip": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift-page-110.zip"
 }
