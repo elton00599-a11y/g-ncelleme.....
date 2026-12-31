@@ -1,9 +1,9 @@
 {
  "v": 10,
- "note": "Baku Drift 5.4.18\nGedə-gedə 360: sürət saxlanır, sonra drift davam edir. Yerində fırlanma silindi.",
+ "note": "Baku Drift 5.4.19\nSonsuz 360 düzəldildi: fırlananda maşın sürət itirir.",
  "url": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift.apk",
- "web": 115,
- "sig": "a662137db1fc881ac80fbe3679ac0fb2a20fe2201bf19168749c050f75d459054dbd2b88e92831ec86296fc0092a950a58c8a2bbaaeb6b31801439cb2a467d4379520b2f7707d86ca576ca192f7394a10122da8710b29785a8f37666bb711e62e737da7a9b0ae29af1af2ee5770432725b6f35fa094568d83dc7624d4aa49447463110284416bfb5efcb7f0843348f55b9487937137074dd52b70441512895a997ecbeb6bfdf530c6a94968151e3a3c110e39435baaca3b81809448a414b8cee9fe4dba4429e90cdd425ade2a56aebf031b463efe2194d3ac1238ec766cd46789e50212157060286d801472c44d1e0db0d5b301a3fcfeb3ead62552f3c25d5d7",
+ "web": 116,
+ "sig": "3eb01b1a202106c4beca285efc984b4d2afd6dff9f674fb5b84e7b85b9c74be8f897c50291a0d9150e8b7cdc65a1bd3824f678e1c5b6553ace4ba8429d29628fc5888405ef1e2eb26deecbafe615b0a642edf734bc157762e4ecef2a9b69fb696b5225bbb3f620ce33a28e0dce33d26e6b9a8a1a10f0a413a3ba8e4f90a9ed5e75541ba3d789cc128a425fca2092d307782f72287e65cc5d2bf0ad983f4ed10a1049f51db114d0a730caeb4f07f63bdc779853cddfc2f15190ade39e345bb8b02e790356b63b76c161f1390d48873d2c5bb0da852718abac69536da76aadb5264671801824966994b972739572db60ede1d430e478b425e8f9b5c3f791d394a1",
  "min": 10,
- "zip": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift-page-115.zip"
+ "zip": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift-page-116.zip"
 }
