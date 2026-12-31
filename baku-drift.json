@@ -1,9 +1,9 @@
 {
  "v": 9,
- "note": "Baku Drift 5.4.9\nMaşının üstündəki yağış damlaları düzəldildi: artıq birlikdə sürüşmür.",
+ "note": "Baku Drift 5.4.10\nQarajda \"Qaz ver\" salondan da işləyir, taxometr hərəkət edir.",
  "url": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift.apk",
- "web": 106,
- "sig": "c03002a572bbe706007b65847d0e816ca048be2c5e5429807bb5a4430a4058f8f34ec1c032e5ea1f439af33303a972370a74dcdc68ae3a883f5b811c40f6d5a555e5c0c33204e907924e0937141e35e699b3a113eca93ebfb2e0662063b853a8b5f58d95541f210c1ddd340684262362f5b0792914a953f5cf179de0882ca29ba7e2b474c879a983d85b50f38bd6a4f809af8c865d5295ef4b1c3bd64ac03d8b5e23683e93787eb20cfd0346fb3c3633c875bf9c43e68761f78d589bcc5365359fb7c51b224efb6967f2fef95089196cd08c5387723cfe47d9bb601c5ab03232f94b901826a9e37ca1b39c7eca5e3a9acc3063d57ca3e76bf73906dc177a9bcc",
+ "web": 107,
+ "sig": "3450f587b3e560a8ad0463725e4a5a2610fc2d4a02411b647cefc44f6fa65ef523faf3f19c3409ed364c91ecf57b96304fb6cf67db1184dbacbd92a0cc62f4b4c4d2c56c5df5c5d0abda62e9d8f21445798c66f70ead1e52555da1205f306e49e08c2fc90fe375e69e73983a9ee862a4dd6eedc796c38d752773aa6307c0a0d083e0f90bba1c6f76ab6fb7fd2eed0ea2576c75543e9329fe3a0e42a3d7de9f521513ff9f5821f458bfc64ec337a4b0f0255fceb4f479d0ff91405f524a3f8c6b8150555885d8a1af51f7e432a7b2bc7f83b69b5e9ad35d9915e11deac5a2b713ffb0aaec922d9403fe63f82513ff47a08329c2f4469f0ed19100e192328af601",
  "min": 9,
- "zip": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift-page-106.zip"
+ "zip": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift-page-107.zip"
 }
