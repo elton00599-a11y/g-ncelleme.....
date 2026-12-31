@@ -1,9 +1,9 @@
 {
  "v": 10,
- "note": "Baku Drift 5.4.16\nE30, E46, Niva və Demonun salonunda qalan kiçik qüsurlar düzəldilib.",
+ "note": "Baku Drift 5.4.17\nDriftdə 360: sükanı axıra qədər çevir, əl əyləcini basıb saxla.",
  "url": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift.apk",
- "web": 113,
- "sig": "89a8887e4951cfef5097e8cf041404fdd3e92ee6e35ed3a520a996a7ba318e42c725651781ca8e8c565bfe1c3653a43c09bec83845b4b34536b1f59d00cf1f4730622e7d17c4ff7457466da2428f85fc5a1f6d5af07c6a7db8dcf2faa243692f2328561bdbea0764de752d48d7522f3d5f373449dc8ff0be49f45d23b8eaeb8a62d807737dadee941ec617aae4e4ae8b036305105b5cf4b189a063752baf16ad707892bd3553d41e0a56b7c6430e1d6740a0b634605e22ce77a59f0b4ff474070a8463735846dfc8a428e5471e7138a3367655d13d90ad63fa479a0e3fcff0f490e8efe5dea90180f5b0f023e5a65ba68098206c091f21507d4b7eba9a437597",
+ "web": 114,
+ "sig": "9f8043232a2dea7f34275abf660d5c2758148c289aefd1047ab2f1c83e989aa5aa0871a0181f454bd59e5c4d6eb9858416798ca8f5083c8754cc408ae0108e900deaa9cc04ae69d812011debd89a3c4b511a714b8ad0270762f18ac93f38a29f234ac502a3f8318395daa2567eb59b8d68212efe2b6aa43aa98ca6eeef7775991f2544d665ef5385049c002f14e8c491625d08aa9fc26a2850ce358eeabbad517271f47467c677e797b988aaa6e4f898cb436b5dc073c6f2548d2f1917e9c9960f4b92ed69a5b02b97aee3f05dddb8bcbdbbf5a96f2f98fb0e11074a2c19c7741978cd7bce9a0bd494e013bbde9820eb388252c9dfb6676bc87c43c50096ccf7",
  "min": 10,
- "zip": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift-page-113.zip"
+ "zip": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift-page-114.zip"
 }
