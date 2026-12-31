@@ -1,9 +1,9 @@
 {
  "v": 10,
- "note": "Baku Drift 5.4.14\nHər maşının öz sükanı var. Kokpitdən drift real videolardakı kimidir: sükan əllərdə fırlanır, sürücü çıxışa baxır.",
+ "note": "Baku Drift 5.4.15\nBütün maşınların kokpiti yoxlanıb düzəldilib: sükanlar, əllər, baxış, tavanlar, cihazlar.",
  "url": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift.apk",
- "web": 111,
- "sig": "a481fb4dcee052bfa45d9d602a47efb605dfd4c394db44860aa46930bf0a2bc95d5e08c90bc9b1af96bac851d1c189b11c4bdfc52512e01a0168f54b8e32edc5d84c6c28f2ec0183de760169b36816a30df2840a12a4ea839a7004f28b7c043e82802bbf32768b32f9ded2da9b4992d25476a843d1079698741cea555ebcac5f9662f61846f4efcccc0de0cf0cdffeeab7401b7591abd5706ddf55fe5c842c18215c64dc3e906c4513416bcb6ca05d3532a35d2e18f6d98fd0c361a10fa192cd52e576228ad1f0fb22c28aecfc21f0393b9f0d7b35cb31f8b0d906cdb773a67b2223be49882188c0df736e68ee3eb5aa8caa4844a7141aac95e80481648978d3",
+ "web": 112,
+ "sig": "565de74e2d6af1a3c1c6b678637e8c3def6e844326218c5ed07b7ff37cca36d3175dd143199376aa7eb3e7be728aa1869c3eedf6fd0572cc191323c57a35c468c3305c303c5aa4a559959f1d0cd83953aca1020885c940c27ce0dd1a62d6a20493e777aa42364dbcf54aab8960bd9dea6ae0eacdfd63867f28d2f51b99df294dc2541c1b3da46ca4ec6b18cedcbe2e11f3ba9e999ccb8e67cc3d8ec765923c035f126f173e1b65f8b32370517e716850665d2ab9d7d5cd264b74ebaf06d15b7d06a0f2a2411c4163ac6d09818d66fea262f6be43f44d6cb3e72080c4d2388c786803d73a88f9c0369a651936e8c348f96b808c193672cdfdf894a9aaa77b9c82",
  "min": 10,
- "zip": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift-page-111.zip"
+ "zip": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift-page-112.zip"
 }
