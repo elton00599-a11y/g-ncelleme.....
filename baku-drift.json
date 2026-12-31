@@ -1,5 +1,9 @@
 {
  "v": 8,
- "note": "Baku Drift 5.4.5\nBundan sonra oyun özü yenilənir, brauzer lazım deyil.",
- "url": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift.apk"
+ "note": "Baku Drift 5.4.6\nBu yeniləmə oyunun içində qurulur.",
+ "url": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift.apk",
+ "web": 103,
+ "sig": "38290fba0b8209feae2ba7d0f612a2992ef9e843b4c8e05d8a247fb00f0cde9eb32b62c60e3a6c0345367ef76ba76e169189dda4d0054047869d038d00b6e3fed4f101029af9ec1bc91856c55c13d4d44d3298b9df6cdf05cec926f2a12961efa591679b1a9ad6de5f0acd47c6b41e67b47e90f79ee4b50614401a91f44e227f5e82d25044f353ffc04d8a4427a8ca839292040816efb8c94af81a61e24774ea9ee6952d55b7aa21e37fc80fb1ed7cd105901d5c7854cd2171c821cc024a9d4081d43a4d8c67f47567f0a18c55872e2818ba6d7a05e76067bc6860322894bd5aaf73629959583f9c55ba79d34b81cdfa30a3d4ec9c097052f267f6aad7a56f5a",
+ "min": 8,
+ "zip": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift-page-103.zip"
 }
