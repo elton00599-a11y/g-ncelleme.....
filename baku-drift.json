@@ -1,9 +1,9 @@
 {
  "v": 9,
- "note": "Baku Drift 5.4.8\nKontrol səhifəsi: hər düymənin nə etdiyi yazılır, düymələri dəyişmək olur. Spotify paneli kamera düymələrini örtmür.",
+ "note": "Baku Drift 5.4.9\nMaşının üstündəki yağış damlaları düzəldildi: artıq birlikdə sürüşmür.",
  "url": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift.apk",
- "web": 105,
- "sig": "aa017c0a84f6fe78dcbbddb83a451f495502cc59b7030540381cbd1c2057ed4b6081b0f409ff818cadf64952ffa48a1c45c37cdc45526ddd4e5aec678ce49315f0daaa084eaad3a727e517f8d099ef2fd6cd78520405df3a8e66f089565d8d1e91ce6bdef4796d7b9297e24017b133ef51cc9dd6db237d8229c53d31c8bfae3508722da7f807fd25008b356aeda4fd2bec289f73a451d608284a043d16448fafa08cd36b8aea4120b6e1ec70cbf901987769c4789e6c6790cab37229e454ec358afb9497ff9557e358b51fda0dcf76ae7d33ca284e8492ca2dcdf20605365b70293e77122881f4294475f46b48e9d5b07c9fd1731c405b2b65a28ec159c0ef60",
+ "web": 106,
+ "sig": "c03002a572bbe706007b65847d0e816ca048be2c5e5429807bb5a4430a4058f8f34ec1c032e5ea1f439af33303a972370a74dcdc68ae3a883f5b811c40f6d5a555e5c0c33204e907924e0937141e35e699b3a113eca93ebfb2e0662063b853a8b5f58d95541f210c1ddd340684262362f5b0792914a953f5cf179de0882ca29ba7e2b474c879a983d85b50f38bd6a4f809af8c865d5295ef4b1c3bd64ac03d8b5e23683e93787eb20cfd0346fb3c3633c875bf9c43e68761f78d589bcc5365359fb7c51b224efb6967f2fef95089196cd08c5387723cfe47d9bb601c5ab03232f94b901826a9e37ca1b39c7eca5e3a9acc3063d57ca3e76bf73906dc177a9bcc",
  "min": 9,
- "zip": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift-page-105.zip"
+ "zip": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift-page-106.zip"
 }
