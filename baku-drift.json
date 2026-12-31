@@ -1,9 +1,9 @@
 {
  "v": 10,
- "note": "Baku Drift 5.4.17\nDriftdə 360: sükanı axıra qədər çevir, əl əyləcini basıb saxla.",
+ "note": "Baku Drift 5.4.18\nGedə-gedə 360: sürət saxlanır, sonra drift davam edir. Yerində fırlanma silindi.",
  "url": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift.apk",
- "web": 114,
- "sig": "9f8043232a2dea7f34275abf660d5c2758148c289aefd1047ab2f1c83e989aa5aa0871a0181f454bd59e5c4d6eb9858416798ca8f5083c8754cc408ae0108e900deaa9cc04ae69d812011debd89a3c4b511a714b8ad0270762f18ac93f38a29f234ac502a3f8318395daa2567eb59b8d68212efe2b6aa43aa98ca6eeef7775991f2544d665ef5385049c002f14e8c491625d08aa9fc26a2850ce358eeabbad517271f47467c677e797b988aaa6e4f898cb436b5dc073c6f2548d2f1917e9c9960f4b92ed69a5b02b97aee3f05dddb8bcbdbbf5a96f2f98fb0e11074a2c19c7741978cd7bce9a0bd494e013bbde9820eb388252c9dfb6676bc87c43c50096ccf7",
+ "web": 115,
+ "sig": "a662137db1fc881ac80fbe3679ac0fb2a20fe2201bf19168749c050f75d459054dbd2b88e92831ec86296fc0092a950a58c8a2bbaaeb6b31801439cb2a467d4379520b2f7707d86ca576ca192f7394a10122da8710b29785a8f37666bb711e62e737da7a9b0ae29af1af2ee5770432725b6f35fa094568d83dc7624d4aa49447463110284416bfb5efcb7f0843348f55b9487937137074dd52b70441512895a997ecbeb6bfdf530c6a94968151e3a3c110e39435baaca3b81809448a414b8cee9fe4dba4429e90cdd425ade2a56aebf031b463efe2194d3ac1238ec766cd46789e50212157060286d801472c44d1e0db0d5b301a3fcfeb3ead62552f3c25d5d7",
  "min": 10,
- "zip": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift-page-114.zip"
+ "zip": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift-page-115.zip"
 }
