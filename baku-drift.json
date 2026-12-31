@@ -1,9 +1,5 @@
 {
- "v": 9,
- "note": "Baku Drift 5.4.11\nYağışda daha sürətli və telefonu az qızdırır. Qrafika ayarlarında CPU və GPU yükünü görmək olar.",
- "url": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift.apk",
- "web": 108,
- "sig": "12272f26f217f69f6661d456650bae6961ec62d3f9e17a4c83472c957802d6347f8e09b1d5ba665ea1875e23f6311ac945c3f4a5e287d2c9e5b9e1709c84e2ffc286c2a3a5f266680e5d30a534a52cfe9f74b7b6b6a87a0cc734202c2b2eb467bb1f61f5d08c3d9c8924347bb4359fcdc9150c6e9376e7be9057c35439897eb4740bb05d8614b785f58a1d2d4c327f51661e4420ad01fdbb92c6d8488c307d856c24a3225f23fe62832710a3ad5e0ba5a323eb500bfad038b8660e0c3b78da42b06b06880933481631524d1f2a6806599dfecf1d461ae6796fc2ef4e006df7597c2f4cb45dc5b4131f4d5e35abca323102300cbf4713a69dfaaf02d533d46b09",
- "min": 9,
- "zip": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift-page-108.zip"
+ "v": 10,
+ "note": "Baku Drift 5.4.12\nSpotify: oyun mahnını özü başladır, əvvəlcədən Spotify açmaq lazım deyil.",
+ "url": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift.apk"
 }
