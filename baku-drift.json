@@ -1,5 +1,9 @@
 {
  "v": 9,
- "note": "Baku Drift 5.4.7\n24 xəta düzəldildi: online, LAN, iki nəfərlik ekran, yeniləmə və tərcümələr.",
- "url": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift.apk"
+ "note": "Baku Drift 5.4.8\nKontrol səhifəsi: hər düymənin nə etdiyi yazılır, düymələri dəyişmək olur. Spotify paneli kamera düymələrini örtmür.",
+ "url": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift.apk",
+ "web": 105,
+ "sig": "aa017c0a84f6fe78dcbbddb83a451f495502cc59b7030540381cbd1c2057ed4b6081b0f409ff818cadf64952ffa48a1c45c37cdc45526ddd4e5aec678ce49315f0daaa084eaad3a727e517f8d099ef2fd6cd78520405df3a8e66f089565d8d1e91ce6bdef4796d7b9297e24017b133ef51cc9dd6db237d8229c53d31c8bfae3508722da7f807fd25008b356aeda4fd2bec289f73a451d608284a043d16448fafa08cd36b8aea4120b6e1ec70cbf901987769c4789e6c6790cab37229e454ec358afb9497ff9557e358b51fda0dcf76ae7d33ca284e8492ca2dcdf20605365b70293e77122881f4294475f46b48e9d5b07c9fd1731c405b2b65a28ec159c0ef60",
+ "min": 9,
+ "zip": "https://raw.githubusercontent.com/elton00599-a11y/g-ncelleme...../main/baku-drift-page-105.zip"
 }
